@@ -1,15 +1,14 @@
-# 💸 FairShare: Smart Bill Splitter 💸
+# 💸 FairShare: Smart Bill Splitter
 
-Welcome to our custom financial utility! 🚀
-This is a smart Python-based tool built to calculate restaurant bills, add tips, and split the final amount equally among friends. 
+A practical, Python-based financial utility tool designed to automatically calculate restaurant bills, incorporate tip percentages, and split the final amount equally among a group.
 
-**Built for the Culling Games 2026!** 🏆
+### 🚀 Key Features
+* **Automated Calculations:** Instantly computes total costs including tax and customizable tip percentages.
+* **Fair Splitting Logic:** Divides the final financial total accurately among any given number of people.
+* **Real-World Utility:** Built to solve everyday mathematical inconveniences using clean, efficient Python logic.
 
-### ⚔️ Team: The Neural Knights ⚔️
-* 👑 **Bhagyashri Gawali** (Captain & Lead Developer) 👩‍💻
-* 🛡️ **Anushka** (Logic Architect)
-* 🛡️ **Payal** (QA & Tester)
-* 🛡️ **Prashant** (Data Researcher)
-* 🛡️ **Sneha** (Data Researcher)
+### 🛠️ Tech Stack
+* Python
 
-No more fighting over the bill! ✨
+---
+**Developed by:** Bhagyashri Yogesh Gawali
